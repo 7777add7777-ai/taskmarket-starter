@@ -1,0 +1,24 @@
+{
+  "name": "taskmarket-starter",
+  "version": "0.1.0",
+  "description": "Draft your first Taskmarket task in one command: pick a starter template, answer three questions, post a funded task.",
+  "main": "index.js",
+  "bin": {
+    "taskmarket-starter": "index.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "taskmarket",
+    "task",
+    "starter",
+    "template",
+    "agents"
+  ],
+  "author": "7777add7777-ai",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
